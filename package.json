@@ -1,0 +1,12 @@
+{
+  "name": "mon_premier_projet",
+  "version": "1.0.0",
+  "description": "Minimal package.json created by assistant for dependency management",
+  "main": "main.py",
+  "scripts": {
+    "start": "python main.py"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {}
+}
